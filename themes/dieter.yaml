@@ -1339,10 +1339,10 @@ dieter-3d:
   # Card
   card-background-color: 'var(--ha-card-background)'
   ha-card-background: '#0E0E0E'  # raised card surface
-  ha-card-box-shadow: '0 6px 20px rgba(0,0,0,0.55)'  # soft elevation
+  ha-card-box-shadow: 'none'  # elevation only on top-level cards (card-mod)
   ha-card-border-radius: '12px'
-  ha-card-border-style: 'solid'
-  ha-card-border-width: '1px'
+  ha-card-border-style: 'none'
+  ha-card-border-width: '0'
   ha-card-border-color: '#262626'  # hairline edge
   border-color: 'var(--background-color)'
   grid-card-gap: '14px'
@@ -1637,7 +1637,7 @@ dieter-3d:
   
   card-mod-root-yaml: |
     .: |
-      /* Keep header visible on mobile; remove previous overrides */
+      /* dieter-3d: cards stay flat; depth lives in the controls (neumorphic) */
 
   card-mod-more-info-yaml: |
     $: |
@@ -1674,11 +1674,25 @@ dieter-3d:
     ha-card {
       transition: none;
       border-style: none;
+      box-shadow: none;
     }
-    .mdc-radio .mdc-radio__background {
-      border-color: var(--switch-unchecked-color);
+    /* Neumorphic buttons: raised by default, pressed when active */
+    button, ha-button, wa-button, .mdc-button, [role="button"] {
+      background: linear-gradient(145deg, #141414, #0b0b0b);
+      border: none;
+      border-radius: 12px;
+      box-shadow: -2px -2px 5px rgba(255,255,255,0.05), 3px 3px 7px rgba(0,0,0,0.7);
     }
-    .mdc-radio.mdc-radio--checked .mdc-radio__background {
-      border-color: var(--accent-color);
+    button:active, ha-button:active, wa-button:active, .mdc-button:active, [role="button"]:active {
+      box-shadow: inset 3px 3px 6px rgba(0,0,0,0.7), inset -2px -2px 5px rgba(255,255,255,0.04);
+    }
+    /* Neumorphic radios: raised ring, pressed+accent when checked */
+    .mdc-radio .mdc-radio__background, input[type="radio"] {
+      border: none;
+      border-radius: 50%;
+      box-shadow: -2px -2px 4px rgba(255,255,255,0.05), 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    .mdc-radio.mdc-radio--checked .mdc-radio__background, input[type="radio"]:checked {
       background-color: var(--accent-color);
-    }  
+      box-shadow: inset 2px 2px 4px rgba(0,0,0,0.6), inset -2px -2px 4px rgba(255,255,255,0.04);
+    }
