@@ -331,6 +331,44 @@ dieter-dark:
   wa-color-brand-fill-normal-hover: '#5b8c70'
   wa-color-brand-fill-normal-active: '#476e58'
 
+  # Switches (ha-switch / wa-switch) — on = muted green, off = neutral
+  ha-switch-background-color: '#2C2C2E'
+  ha-switch-background-color-hover: '#363636'
+  ha-switch-border-color: '#48484A'
+  ha-switch-thumb-background-color: '#8E8E93'
+  ha-switch-thumb-background-color-hover: '#98989D'
+  ha-switch-thumb-border-color: '#8E8E93'
+  ha-switch-thumb-border-color-hover: '#98989D'
+  ha-switch-checked-background-color: 'var(--primary-color)'
+  ha-switch-checked-background-color-hover: '#5b8c70'
+  ha-switch-checked-border-color: 'var(--primary-color)'
+  ha-switch-checked-border-color-hover: '#5b8c70'
+  ha-switch-checked-thumb-background-color: '#F5F5F5'
+  ha-switch-checked-thumb-background-color-hover: '#FFFFFF'
+  ha-switch-checked-thumb-border-color: '#F5F5F5'
+  ha-switch-checked-thumb-border-color-hover: '#FFFFFF'
+
+  # Radio options (ha-radio / wa-radio) — checked = muted green
+  ha-radio-option-background-color: 'transparent'
+  ha-radio-option-background-color-hover: 'var(--ha-color-neutral-10)'
+  ha-radio-option-border-color: '#636366'
+  ha-radio-option-border-color-hover: 'var(--primary-color)'
+  ha-radio-option-active-color: 'var(--primary-color)'
+  ha-radio-option-checked-background-color: 'var(--primary-color)'
+  ha-radio-option-checked-icon-color: '#F5F5F5'
+
+  # Scrollbars, focus ring, dialogs, icon buttons
+  scrollbar-thumb-color: '#48484A'
+  ha-focus-ring: '2px solid var(--accent-color)'
+  ha-dialog-border-radius: 'var(--ha-card-border-radius)'
+  ha-dialog-header-title-color: 'var(--text-color)'
+  ha-dialog-header-subtitle-color: 'var(--secondary-text-color)'
+  ha-dialog-surface-background: 'var(--background-color)'
+  ha-icon-button-border-radius: 'var(--ha-card-border-radius)'
+  ha-icon-button-background: 'transparent'
+  ha-icon-button-inactive-color: 'var(--secondary-text-color)'
+  ha-icon-button-active-color: 'var(--primary-color)'
+
   card-mod-theme: dieter-dark
   
   card-mod-root-yaml: |
@@ -702,6 +740,44 @@ dieter-light:
   wa-color-brand-fill-loud-active: '#476e58'
   wa-color-brand-fill-normal-hover: '#5b8c70'
   wa-color-brand-fill-normal-active: '#476e58'
+
+  # Switches — on = muted green, off = light neutral
+  ha-switch-background-color: '#E5E5EA'
+  ha-switch-background-color-hover: '#D9D9DE'
+  ha-switch-border-color: '#C7C7CC'
+  ha-switch-thumb-background-color: '#FFFFFF'
+  ha-switch-thumb-background-color-hover: '#F5F5F5'
+  ha-switch-thumb-border-color: '#C7C7CC'
+  ha-switch-thumb-border-color-hover: '#B4B4B9'
+  ha-switch-checked-background-color: 'var(--primary-color)'
+  ha-switch-checked-background-color-hover: '#5b8c70'
+  ha-switch-checked-border-color: 'var(--primary-color)'
+  ha-switch-checked-border-color-hover: '#5b8c70'
+  ha-switch-checked-thumb-background-color: '#FFFFFF'
+  ha-switch-checked-thumb-background-color-hover: '#F5F5F5'
+  ha-switch-checked-thumb-border-color: '#FFFFFF'
+  ha-switch-checked-thumb-border-color-hover: '#F5F5F5'
+
+  # Radio options — checked = muted green
+  ha-radio-option-background-color: 'transparent'
+  ha-radio-option-background-color-hover: 'var(--ha-color-neutral-90)'
+  ha-radio-option-border-color: '#C7C7CC'
+  ha-radio-option-border-color-hover: 'var(--primary-color)'
+  ha-radio-option-active-color: 'var(--primary-color)'
+  ha-radio-option-checked-background-color: 'var(--primary-color)'
+  ha-radio-option-checked-icon-color: '#FFFFFF'
+
+  # Scrollbars, focus ring, dialogs, icon buttons
+  scrollbar-thumb-color: '#C7C7CC'
+  ha-focus-ring: '2px solid var(--primary-color)'
+  ha-dialog-border-radius: 'var(--ha-card-border-radius)'
+  ha-dialog-header-title-color: 'var(--text-color)'
+  ha-dialog-header-subtitle-color: 'var(--secondary-text-color)'
+  ha-dialog-surface-background: 'var(--background-color)'
+  ha-icon-button-border-radius: 'var(--ha-card-border-radius)'
+  ha-icon-button-background: 'transparent'
+  ha-icon-button-inactive-color: 'var(--secondary-text-color)'
+  ha-icon-button-active-color: 'var(--primary-color)'
 
   card-mod-theme: dieter-light
   
@@ -1083,6 +1159,44 @@ dieter-authentic:
   wa-color-brand-fill-loud-active: '#5d5618'
   wa-color-brand-fill-normal-hover: '#8a824a'
   wa-color-brand-fill-normal-active: '#5d5618'
+
+  # Switches — on = muted green, off = light neutral
+  ha-switch-background-color: '#C9CEC7'
+  ha-switch-background-color-hover: '#BCC2BB'
+  ha-switch-border-color: '#AEB4AC'
+  ha-switch-thumb-background-color: '#FDFDFB'
+  ha-switch-thumb-background-color-hover: '#F2F2EE'
+  ha-switch-thumb-border-color: '#AEB4AC'
+  ha-switch-thumb-border-color-hover: '#9AA098'
+  ha-switch-checked-background-color: 'var(--primary-color)'
+  ha-switch-checked-background-color-hover: '#5b8c70'
+  ha-switch-checked-border-color: 'var(--primary-color)'
+  ha-switch-checked-border-color-hover: '#5b8c70'
+  ha-switch-checked-thumb-background-color: '#FDFDFB'
+  ha-switch-checked-thumb-background-color-hover: '#F2F2EE'
+  ha-switch-checked-thumb-border-color: '#FDFDFB'
+  ha-switch-checked-thumb-border-color-hover: '#F2F2EE'
+
+  # Radio options — checked = muted green
+  ha-radio-option-background-color: 'transparent'
+  ha-radio-option-background-color-hover: 'var(--ha-color-neutral-80)'
+  ha-radio-option-border-color: '#AEB4AC'
+  ha-radio-option-border-color-hover: 'var(--primary-color)'
+  ha-radio-option-active-color: 'var(--primary-color)'
+  ha-radio-option-checked-background-color: 'var(--primary-color)'
+  ha-radio-option-checked-icon-color: '#FDFDFB'
+
+  # Scrollbars, focus ring, dialogs, icon buttons
+  scrollbar-thumb-color: '#AEB4AC'
+  ha-focus-ring: '2px solid var(--accent-color)'
+  ha-dialog-border-radius: 'var(--ha-card-border-radius)'
+  ha-dialog-header-title-color: 'var(--text-color)'
+  ha-dialog-header-subtitle-color: 'var(--secondary-text-color)'
+  ha-dialog-surface-background: 'var(--background-color)'
+  ha-icon-button-border-radius: 'var(--ha-card-border-radius)'
+  ha-icon-button-background: 'transparent'
+  ha-icon-button-inactive-color: 'var(--secondary-text-color)'
+  ha-icon-button-active-color: 'var(--primary-color)'
 
   card-mod-theme: dieter-authentic
   
