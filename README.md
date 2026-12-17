@@ -47,7 +47,27 @@ Earlier revisions of the dark theme left the frontend's `ha-color-*` semantic to
 
 ### Typography
 
-Dieter requests *Work Sans*, *IBM Plex Sans* and *Reddit Mono*. Home Assistant doesn't ship these faces, so they gracefully fall back to your system sans/monospace fonts. Install them (or load them via a browser user-stylesheet) if you want the exact typeface — nothing breaks without them.
+Dieter requests *Work Sans* (primary), *IBM Plex Sans* (secondary) and a monospace companion.
+Home Assistant doesn't ship these faces, so without setup they gracefully fall back to your
+system fonts — nothing breaks.
+
+For the exact typeface, use **[Home Assistant Custom Fonts](https://github.com/etoyuni/homeassistant-customfonts)**
+(MIT, HACS): it injects fonts into every Web Component / Shadow DOM, which a theme alone cannot do.
+
+Two ways to feed it:
+
+1. **Google Fonts** — paste a fonts.google.com CSS URL, or pick a preset.
+2. **Repo-hosted woff2** — subset files ship in [`fonts/`](fonts/README.md) under the SIL Open
+   Font License 1.1; paste their jsDelivr URL into **Font File URL**, e.g.
+   `https://cdn.jsdelivr.net/gh/strhwste/dieter@main/fonts/work-sans-latin-400-normal.woff2`
+
+Recommended stack (all OFL, see [`fonts/README.md`](fonts/README.md) for links & license):
+
+| Role | Family |
+| ---- | ------ |
+| Primary | Work Sans |
+| Secondary | IBM Plex Sans |
+| Code / mono | IBM Plex Mono |
 
 ---
 
