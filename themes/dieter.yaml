@@ -62,6 +62,7 @@ dieter-dark:
   app-header-background-color: '#010101'  # almost black
   header-height: 48px
   accent-color: '#ffd700'  # Dieter Rams yellow
+  text-accent-color: '#000000'  # dark text on the yellow accent (badges, chips)
   accent-medium-color: 'var(--accent-color)'
   app-header-edit-background-color: '#010101'  # almost black
 
@@ -484,6 +485,7 @@ dieter-light:
   app-header-background-color: '#F5F5F5'  # subtle warm off white
   header-height: 48px
   accent-color: '#ffd700'  # Dieter Rams yellow (consistent with dark theme)
+  text-accent-color: '#000000'  # dark text on the yellow accent (badges, chips)
   accent-medium-color: 'var(--accent-color)'
   app-header-edit-background-color: '#F5F5F5'
 
@@ -903,6 +905,7 @@ dieter-authentic:
   app-header-background-color: '#D3D8D2'
   header-height: 48px
   accent-color: '#F1B73A'  # Authentic Braun orange
+  text-accent-color: '#010101'  # dark text on the orange accent (badges, chips)
   accent-medium-color: 'var(--accent-color)'
   app-header-edit-background-color: '#D3D8D2'
 
