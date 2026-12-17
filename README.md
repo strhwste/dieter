@@ -34,6 +34,7 @@
 | `dieter-dark` | Pure-black canvas, muted-green accents, Rams yellow highlights. |
 | `dieter-light` | Warm off-white canvas, charcoal text, the same green/yellow accents. |
 | `dieter-authentic` | Braun-era cream and olive with orange highlights — the most "vintage" of the three. |
+| `dieter-3d` | Depth variant: raised cards, hairline borders and soft shadows over the black canvas. |
 
 All three are tuned for the **2026 Home Assistant frontend** (Web Awesome components), so dropdowns, secondary buttons, dialogs and popups keep proper contrast in every theme.
 
