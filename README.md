@@ -45,6 +45,10 @@ This release restores full visibility of the new Web Awesome UI elements on Home
 
 Earlier revisions of the dark theme left the frontend's `ha-color-*` semantic tokens undefined, which made the redesigned **dropdowns, secondary buttons and dialogs** fall back to light-theme defaults — light-grey boxes and invisible labels on a black canvas. The theme now defines the complete dark semantic layer (surfaces, neutral/primary/danger/success/warning fills, borders and text), so every control renders with the intended Dieter Rams palette.
 
+### Typography
+
+Dieter requests *Work Sans*, *IBM Plex Sans* and *Reddit Mono*. Home Assistant doesn't ship these faces, so they gracefully fall back to your system sans/monospace fonts. Install them (or load them via a browser user-stylesheet) if you want the exact typeface — nothing breaks without them.
+
 ---
 
 ## Installation
